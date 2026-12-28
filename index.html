@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>驰航智造 · 生产管家预览</title><style>*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#162e44;font:15px/1.55 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}.wrap{width:min(1390px,94%);margin:auto}button,select,textarea,input{font:inherit;color:inherit}button{border:0;background:#135cca;color:white;border-radius:7px;padding:9px 15px;font-weight:600;cursor:pointer}button:hover{filter:brightness(.94)}button:focus-visible{outline:3px solid #3799ff}button:disabled{opacity:.5}header{background:#112b41;color:white}header .wrap,nav,aside,.row,.actions,header strong,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header .wrap,.row{justify-content:space-between}header strong{font-size:21px;letter-spacing:1px}nav{gap:3px}nav button,aside button{background:transparent;padding:21px 14px;color:#bfcede;border-radius:0;font-weight:500;border-bottom:3px solid transparent}nav .on{color:#fff;border-color:#50dfc3;background:#203c53}aside button{padding:7px;color:#fff;font-size:14px}aside select{width:auto;color:white;background:#25445c;border-color:#416078;font-size:14px;margin:0;padding:6px}h1,h2,h3,p{margin:0}h1{font-size:25px}h2{font-size:18px}h3{font-size:16px}small,footer,.muted{font-size:13px;color:#627587}.top{margin:24px 0 18px}.actions{gap:8px}.light{color:#224969;background:white;border:1px solid #cedae3}.link{background:transparent;padding:3px;color:#155ab7}.danger{background:#bc3c27}.hot{color:#b53822}.ok{color:#007664}.panel{background:white;border:1px solid #dfe6ec;border-radius:12px;padding:21px;min-width:0;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(315px,1fr);gap:18px;margin-bottom:18px}.section{margin-bottom:16px}.legend{gap:14px;font-size:13px}.legend span:before,.status:before{content:'';display:inline-block;background:var(--c);width:8px;height:8px;border-radius:50%;margin-right:6px}.s0{--c:#657889;--bg:#f1f4f8}.s1{--c:#007864;--bg:#eaf7f3}.s2,.s5{--c:#305fbd;--bg:#edf3ff}.s3{--c:#995609;--bg:#fff5df}.s4{--c:#bf3b25;--bg:#ffede9}.map{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.unit{background:var(--bg);padding:13px;text-align:left;color:#193145;min-width:0;border-radius:8px;box-shadow:inset 0 -3px var(--c);font-size:16px;overflow-wrap:anywhere}.unit svg{color:var(--c);width:27px;height:26px}.unit .row{gap:3px}.unit small{display:block;font-weight:400;color:#42586a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.status{color:var(--c);font-size:13px;display:block;margin:7px 0 1px}.tag{display:inline-block;padding:3px 9px;border-radius:5px;font-size:13px;font-weight:600;background:var(--bg);color:var(--c)}.event{padding:16px 0;border-top:1px solid #e4eaf0}.event p{margin:7px 0}.event .actions{margin-top:9px}.event button,.sm{padding:6px 11px;font-size:14px}.note{background:#edf4fb;padding:13px;margin:12px 0;color:#244567;border-radius:7px}.job{display:grid;grid-template-columns:1.1fr 2fr 1fr auto;align-items:center;gap:20px;padding:15px 0;border-top:1px solid #e4eaf0}.steps,.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.steps{grid-template-columns:repeat(auto-fit,minmax(82px,1fr));font-size:13px}.bar{height:6px;border-radius:4px;background:#e5eaf0;margin-top:6px}.bar b{display:block;height:100%;border-radius:4px;background:#128878}.log{padding:12px 0;border-bottom:1px solid #e5eaf0}.empty{padding:28px 0;color:#536c82}footer.wrap{padding:18px 0 36px}dialog{width:min(520px,95%);border:0;border-radius:15px;padding:22px;color:inherit;max-height:92dvh;overflow-wrap:anywhere}dialog::backdrop{background:#061e3999}dialog .actions{margin-top:17px}dialog .row:first-child{margin-bottom:14px}label{display:block;font-weight:600;margin:10px 0 2px;font-size:14px}input,select,textarea{display:block;border:1px solid #c5d2dc;border-radius:6px;width:100%;min-width:0;padding:10px;margin:5px 0;font-weight:400;font-size:16px;background:white}textarea{min-height:80px}dialog form>button{width:100%;margin-top:16px}#toast{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);width:max-content;max-width:92vw;background:#142f46;color:white;padding:12px 18px;border-radius:10px;z-index:5}.qr{text-align:center}.qr svg{width:228px;max-width:100%;height:auto}details{margin:15px 0}summary{cursor:pointer;font-weight:bold}.err{color:#b63822;font-size:14px}.hero{font-size:20px;font-weight:600;margin-bottom:12px}.big{font-size:19px;padding:21px 6px}
+@media(max-width:1150px){.grid{grid-template-columns:1fr}.unit{padding:11px}.job{grid-template-columns:1fr 2fr 1fr}.job>.actions{grid-column:1/-1}nav button{padding:19px 9px}}
+@media(max-width:900px){header .wrap{padding-top:12px;gap:5px}nav{order:3;width:100%;overflow:auto;flex-wrap:nowrap;justify-content:space-between}nav button{padding:12px 5px;white-space:nowrap;font-size:14px}.legend{gap:9px}.job{grid-template-columns:1fr auto;gap:12px}.job .steps{grid-column:1/-1;grid-row:2}.unit svg{width:21px}.map{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:620px){header strong{font-size:17px;gap:6px}header strong svg{width:28px}.top{margin:16px 0}.panel{padding:14px}.map{grid-template-columns:repeat(3,1fr);gap:6px}.unit{font-size:14px;padding:9px}.unit small{font-size:12px}.unit svg{display:none}.status{margin:4px 0}.actions button{padding:8px 10px;font-size:14px}h1{font-size:22px}h2{font-size:17px}.steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}aside{gap:4px}dialog{padding:16px}.row{gap:8px}.legend{font-size:12px}nav button{font-size:13px}.job>.actions{gap:5px}.job .actions button{padding:7px 8px}.job h3{font-size:15px}}
+@media print{header,.top,button,footer,dialog{display:none!important}.grid{display:block}.panel{break-inside:avoid}.unit{box-shadow:none;border:1px solid #ccc}}
+*{box-sizing:border-box}body{--bgpage:#f5f5f7;--surface:#fff;--text:#1d1d1f;--sub:#626269;--blue:#0062cc;--line:#e6e6eb;--tint:#eaf3ff;--glass:#ffffffed;background:var(--bgpage);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}.wrap{width:min(1050px,92%)}header{background:var(--glass);color:var(--text);border-bottom:1px solid var(--line)}header strong{font-size:19px;letter-spacing:0;gap:8px}header strong svg{height:30px;width:30px}aside small{color:var(--sub)}button{border-radius:24px;min-height:44px;padding:10px 19px;background:var(--blue);font-weight:550}button:active{opacity:.75}.link{color:var(--blue);padding:3px 4px}.light{border:none;background:var(--tint);color:var(--blue)}small,footer,.muted{font-size:14px;color:var(--sub);font-weight:400}h1{font-size:32px;font-weight:700;letter-spacing:-1px}h2{font-size:20px}h3{font-size:17px}.top{margin:28px 0 20px}.row{gap:8px}nav{gap:6px;padding:10px 0}nav button{display:flex;align-items:center;gap:6px;position:relative;color:var(--sub);background:none;border:none;border-radius:26px;padding:9px 16px;font-size:15px}nav svg{width:20px;height:20px}nav .on{background:var(--tint);color:var(--blue);font-weight:650}em{background:#cd291d;color:white;border-radius:18px;font:600 12px/18px system-ui;min-width:18px;font-style:normal}.dashboard{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;margin-bottom:20px}.panel,dialog{border:0;background:var(--surface);padding:18px 25px 21px;border-radius:22px;color:var(--text)}.panel{box-shadow:0 2px 8px #13273904}.machineSummary{display:flex;align-items:center;gap:7%;min-height:212px}.dial{position:relative;flex:0 0 40%;background:none;padding:0;color:var(--text)}.dial svg{display:block;width:100%}.dial span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;font-size:14px;color:var(--sub)}.dial b{font-size:44px;line-height:1.15;letter-spacing:-1px;color:var(--text)}.list{flex:1;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.list>div{padding:7px 0;border-bottom:1px solid var(--line)}.list>div:nth-last-child(-n+2){border:none}.list b{font-size:20px}.status{font-size:14px;margin:0;color:var(--text)}.s0{--c:#81818b}.s1{--c:#159758}.s2{--c:#3477d3}.s3{--c:#e48b05}.s4{--c:#df3d32}.s5{--c:#8661be}.task,.progress{display:block;width:100%;background:none;border-radius:0;color:inherit;text-align:left;padding:14px 0;overflow-wrap:anywhere}.task+.task,.progress+.progress,.event,.job,.log{border-color:var(--line)}.task+.task,.progress+.progress{border-top:1px solid var(--line)}.task{display:flex;gap:14px;align-items:center;padding:11px 0}.task:last-child,.progress:last-child{padding-bottom:3px}.task small{display:block;margin-top:2px}.task i{margin-left:auto;color:var(--sub);font:26px/1 system-ui}.symbol{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border-radius:13px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,var(--surface))}.symbol.s3{color:#a26200}.progress small{font-size:14px}.progress b small{margin-left:8px}.bar{height:7px;background:var(--line);margin:9px 0 6px}.bar b{background:#1879e9}.hot,.err{color:#bc2c1f}.note{background:var(--tint);color:var(--text)}.recent{margin-top:26px}.job{grid-template-columns:1fr 2.2fr 1fr auto;gap:14px}.job .steps{grid-template-columns:repeat(4,1fr)}.job .actions{grid-column:auto}.unit{box-shadow:none;background:var(--bgpage);color:var(--text);border-radius:15px}.unit small,.empty{color:var(--sub)}.unit .status{margin:8px 0}.map{gap:12px}.tag{border-radius:8px;font-size:14px;background:var(--bgpage);color:var(--text)}.tag.s4{color:#b12219;background:#ffe9e7}.tag.s1{color:#00633c;background:#dcf7e9}.panel>.section>.actions,.panel>.section>.link{display:none}input,select,textarea{background:var(--bgpage);color:var(--text);border-color:var(--line);border-radius:10px;min-height:44px}dialog{max-height:88dvh}dialog::backdrop{background:#12131a66}.section{margin-bottom:12px}footer.wrap{padding-bottom:32px}.big{padding:18px 0;border-radius:14px}#toast{bottom:100px}
+@media(max-width:940px){.dashboard{grid-template-columns:1fr}.machineSummary{min-height:0;gap:8%;justify-content:space-evenly}.dial{max-width:160px}.list{max-width:360px;grid-template-columns:repeat(3,1fr)}.list>div{border:0}.job{grid-template-columns:1fr auto}.job>.actions{grid-column:1/-1}header .wrap{padding:10px 0}nav{position:fixed;z-index:10;bottom:0;left:0;right:0;background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--line);gap:0;flex-wrap:nowrap}nav button{flex:1;flex-direction:column;gap:2px;padding:4px 0;font-size:13px}nav .on{background:transparent}nav svg{width:23px;height:23px}em{position:absolute;top:0;left:calc(50% + 5px)}footer.wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom))}.top{margin:20px 0 14px}header{background:transparent;border:none}body{padding-top:4px}}
+@media(max-width:620px){.dashboard{gap:14px;margin-bottom:14px}.panel,dialog{padding:12px 18px 17px;border-radius:19px}.top{margin:10px 0 14px}h1{font-size:28px}h2{font-size:19px}.link{font-size:15px}.top button{padding:8px 16px;font-size:15px}.machineSummary{gap:6%;margin:5px 0}.list{grid-template-columns:1fr 1fr;column-gap:10px}.list>div{display:flex;align-items:center;gap:3px;justify-content:space-between}.list b{font-size:16px}.status{font-size:13px}.status:before{margin-right:4px}.dial{flex-basis:36%}.dial b{font-size:32px}.dial span{font-size:12px}.task{gap:11px}.map{gap:6px}.unit{padding:10px 8px}.unit small{font-size:12px}.progress small{font-size:13px}.big{font-size:17px}}
+@media(max-width:374px){.list>div{display:block;padding:1px 0}.list b{font-size:14px}.dial b{font-size:26px}.panel{padding:10px 14px 15px}.map{grid-template-columns:1fr 1fr}.task{font-size:15px}.task small{font-size:13px}.symbol{width:35px;height:35px}.top button{padding:7px 12px}}
+@media(prefers-color-scheme:dark){body{--bgpage:#101012;--surface:#202023;--text:#f5f5f7;--sub:#b5b5bd;--line:#38383c;--blue:#62afff;--tint:#16334f;--glass:#202023ee;color-scheme:dark}button{color:#071625}.hot,.err{color:#ff8175}.symbol.s3{color:#ffb053}.task,.progress,.dial,.unit{color:var(--text)}.symbol.s4{color:#ff8175}.danger{color:white}}
+@media(prefers-reduced-transparency:reduce){nav,header{background:var(--surface);backdrop-filter:none}}
+@media(min-width:941px){.dashboard{align-items:stretch}}.task:hover,.progress:hover{background:var(--bgpage)} .list .status{font-weight:500} .event{scroll-margin:90px}
+</style></head><body><header><div class="wrap"><strong><svg width="35" height="32" viewBox="0 0 35 32" fill="none"><path d="M32 4H12L3 16l9 12h20l-5-7H16l-4-5 4-5h11Z" fill="#1676ea"/><path d="M19 14h14l-3 4H16Z" fill="#4aaaf7"/></svg>驰航智造</strong><nav id="nav"></nav><aside id="tools"></aside></div></header><main class="wrap" id="main"></main><footer class="wrap" id="foot"></footer><dialog id="modal"></dialog><div id="toast" role="status" hidden></div><script>'use strict'
+const states=['待机','生产中','调机','待料','故障','保养'],kinds=['设备故障','质量异常','缺料','交期风险','其他'],phases=['待接单','处理中','待复核','已关闭']
+const day=(t=Date.now())=>new Date(t+28800000).toISOString().slice(0,10)
+function init(sample){
+ let t=Date.now(),jobs=[],machines=[],issues=[],logs=[]
+ if(sample){
+ for(let [i,n] of ['精密轴套','法兰盘','定位销','连接座','传动轴'].entries()){
+ let q=[[1000,880,720,640],[500,360,240,210],[800,680,530,480],[120,100,90,70],[400,400,400,400]][i]
+ jobs.push({code:'CH-0'+(61+i),name:n,n:q[0],due:day(t+[-1,1,2,4,0][i]*86400000),route:['下料','机加工','检验','入库'],q,bad:[0,0,0,0],cost:[28,4200,32,5300,380],hours:40+i*4})
+ }
+ ;[1,1,4,1,0,1,2,1,3,1,1,0,1,5,1].forEach((s,i)=>machines.push({name:String(i+1).padStart(2,'0')+'号机',s,j:s===0||s===5?-1:i%4,by:'示例班组',time:t-(16+i*9)*60000}))
+ issues=[{m:2,j:2,k:0,msg:'主轴报警，已暂停加工，等待维修。',who:'王师傅',owner:'维修组',urgent:true,stage:0,time:t-34*60000,notes:[]},{m:8,j:0,k:2,msg:'下一批棒料未到，请仓库核对到料时间。',who:'赵师傅',owner:'仓库',urgent:false,stage:1,time:t-26*60000,notes:['仓库已接单，正在核对库存。']}]
+ }
+ return {jobs,machines,issues,logs,rev:0}
+}
+function change(d,a,admin=true,now=Date.now()){
+ function check(v,t='填写内容无效'){if(!v)throw Error(t)}
+ function str(v){check(typeof v==='string'&&v.trim()&&v.length<=240,'请补全必填文字，限 240 字');return v.trim()}
+ function val(v,max=1e8){check((typeof v==='number'||typeof v==='string'&&v.trim())&&+v>=0&&+v<=max&&Number.isFinite(+v),'请检查数字和范围');return +v}
+ function idx(v,max=1e8){let i=val(v,max);check(Number.isInteger(i),'件数必须是整数');return i}
+ let {machines:M,jobs:J,issues:I}=d,who=str(a.who),note='',j=-1,m=-1,h=0,good=0,bad=0
+ if(!admin)check(['status','issue','progress','take','fix'].includes(a.op),'仅管理员可操作')
+ const mid=()=>idx(a.m,M.length-1),jid=()=>idx(a.j,J.length-1),maybeJ=()=>a.j==='-1'?-1:jid()
+ const set=(u,s,j)=>Object.assign(u,{s,j,by:who,time:now})
+ switch(a.op){
+ case 'machine':{
+ let name=str(a.name);check(!M.some((u,i)=>u.name===name&&i!==+a.m),'设备名称重复')
+ if(a.m==='-1'){m=M.length;M.push({name,s:0,j:-1,by:who,time:now});note='添加设备 '+name}
+ else{m=mid();note='设备更名 '+M[m].name+' → '+name;M[m].name=name}break}
+ case 'job':{
+ let code=str(a.code),name=str(a.name),n=idx(a.n),due=str(a.due),route=str(a.route).split(/[,，、]/).map(s=>s.trim())
+ check(!J.some(o=>o.code===code),'订单号已使用');check(n>0&&/^\d{4}-\d\d-\d\d$/.test(due)&&Number.isFinite(Date.parse(due))&&new Date(due).toISOString().slice(0,10)===due,'检查数量和日期')
+ check(route.length<=15&&route.every(Boolean)&&new Set(route).size===route.length,'工序须有名称且不重复，最多15道')
+ j=J.length;J.push({code,name,n,due,route,q:route.map(()=>0),bad:route.map(()=>0),cost:null,hours:0});note='新建订单 '+name+' '+n+' 件';break}
+ case 'edit':{
+ j=jid();let o=J[j],n=idx(a.n),due=str(a.due);check(n>0&&n>=o.q[0]&&/^\d{4}-\d\d-\d\d$/.test(due)&&Number.isFinite(Date.parse(due))&&new Date(due).toISOString().slice(0,10)===due,'数量不能小于首道已报数，请核对日期')
+ note='修改订单 '+o.n+' 件 '+o.due+' → '+n+' 件 '+due;Object.assign(o,{n,due,name:str(a.name)});break}
+ case 'cost':j=jid();J[j].cost=['price','material','wage','machine','extra'].map(k=>val(a[k],1e10));note='更新核算参数';break
+ case 'status':{
+ m=mid();j=maybeJ();let s=idx(a.s,5),u=M[m]
+ check(s!==1||j>=0,'生产中须关联订单')
+ check(s!==4||u.s===4,'新故障请上报异常')
+ check(s===4||!I.some(e=>e.m===m&&e.k===0&&e.stage!==3),'请先复核关闭该设备故障')
+ check(u.s!==4||s!==4||u.j===j,'请先处理设备故障')
+ note=states[u.s]+' → '+states[s];set(u,s,j);break}
+ case 'progress':{
+ j=jid();m=a.m==='-1'?-1:mid();let o=J[j],k=idx(a.step,o.route.length-1),max=k?o.q[k-1]:o.n
+ good=idx(a.good);bad=idx(a.bad);h=val(a.hours,10000)
+ check(good+bad+h>0,'请输入数量或人工工时');check(o.q[k]+good<=max,'超过订单数量或上道合格数，请刷新核对')
+ check(m<0||M[m].j===j,'设备未绑定本单，请先更新设备，或选择线下工序')
+ o.q[k]+=good;o.bad[k]+=bad;o.hours=+(o.hours+h).toFixed(4);note=o.route[k]+' 合格 '+good+' 件，报废 '+bad+' 件，人工 '+h+' 小时';break}
+ case 'undo':{
+ let l=d.logs[idx(a.l,d.logs.length-1)];check(l.op==='progress'&&!l.undone,'无法撤回');j=l.j;m=l.m;let o=J[j],k=l.step;check(o.q[k]-l.good>=(o.q[k+1]||0),'请先核对下道工序');o.q[k]-=l.good;o.bad[k]-=l.bad;o.hours=+(o.hours-l.h).toFixed(4);l.undone=true;note='撤回 '+l.note+'。'+str(a.msg);break}
+ case 'issue':{
+ m=a.m==='-1'?-1:mid();j=maybeJ();let k=idx(a.k,4),msg=str(a.msg),owner=str(a.owner)
+ check(j>=0||m>=0,'请选择设备或订单');if(k===0){check(m>=0,'设备故障请选机台');check(!I.some(e=>e.m===m&&e.k===0&&e.stage!==3),'已有未结故障');j=M[m].j>=0?M[m].j:j;set(M[m],4,j)}
+ I.push({m,j,k,msg,owner,who,urgent:a.urgent==='1'||k===0,stage:0,time:now,notes:[]});note=kinds[k]+'，交给'+owner+'。'+msg;break}
+ case 'take':case 'fix':case 'back':case 'close':{
+ let e=I[idx(a.i,I.length-1)],s=e.stage;check(({take:0,fix:1,back:2,close:2})[a.op]===s,'状态已变化')
+ j=e.j;m=e.m;e.stage=a.op==='back'?1:s+1;note=kinds[e.k]+' '+(a.op==='back'?'退回':phases[e.stage])+' '+str(a.msg)
+ e.notes.push({time:now,who,note});if(e.stage===3&&e.k===0)set(M[m],0,-1);break}
+ default:throw Error('无此操作')
+ }
+ d.logs.push({time:now,op:a.op,who,note,j,m,h,good,bad,step:a.op==='progress'?+a.step:null})
+ d.rev++
+}
+if(typeof module!=='undefined')module.exports={change,init}
+
+
+'use strict'
+const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x])),local=true,dlg=$('modal')
+let space='demo',admin=true,loop=false,d=init(true),tab=0,clock=0,tm,who='体验员'
+const now=()=>Date.now()+clock,date=t=>new Date(t+28800000).toISOString().slice(5,16).replace('T',' '),warn=e=>e.stage<3&&(e.urgent||(!e.stage&&now()-e.time>=9e5)),code=j=>esc(d.jobs[j]?.code||'未关联订单'),machine=m=>esc(d.machines[m]?.name||'线下工序'),late=o=>o.q.at(-1)<o.n&&o.due<day(now()),btn=(name,f,c='light')=>'<button type="button" class="'+c+'" onclick="'+f+'">'+name+'</button>',tag=(s,c=0)=>'<span class="tag s'+c+'">'+s+'</span>',empty=s=>'<div class="empty">'+s+'</div>',opt=(arr,v)=>arr.map(([k,t])=>'<option value="'+k+'" '+(String(k)===String(v)?'selected':'')+'>'+esc(t)+'</option>').join(''),opts=(arr,v)=>opt(arr.map((x,i)=>[i,x]),v)
+function toast(s){clearTimeout(tm);$('toast').hidden=false;$('toast').textContent=s;tm=setTimeout(()=>$('toast').hidden=true,3800)}
+const icon='<svg viewBox="0 0 34 29" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 25V5h29v20H2Zm3 3h24M22 5v20M8 5V2h8v3M5 9h14v11H5zM12 9v11m13-11h3v4h-3zm0 8h3m-3 3h3"/></svg>'
+function map(){
+ return '<section class="panel"><div class="row section"><h2>机台分布 <small>共 '+d.machines.length+' 台</small></h2><div class="legend">'+[1,0,2,3,4,5].map(i=>'<span class="s'+i+'">'+states[i]+' '+d.machines.filter(m=>m.s===i).length+'</span>').join('')+'</div><div class="actions">'+(admin?'':'')+'</div></div><div class="map">'+d.machines.map((u,i)=>btn('<div class="row"><b>'+esc(u.name)+'</b>'+icon+'</div><span class="status">'+states[u.s]+'</span><small>'+code(u.j)+'</small>','unit('+i+')','unit s'+u.s)).join('')+'</div>'+(d.machines.length?'':empty('请管理人员先添加机床。可按车间编号命名。'))+'</section>'
+}
+function eventList(limit=false,closed=false){
+ let arr=d.issues.map((e,i)=>({...e,i})).filter(e=>(e.stage===3)===closed).sort((a,b)=>Number(warn(b))-Number(warn(a))||b.time-a.time)
+ return arr.slice(0,limit?2:undefined).map(e=>'<div class="event"><div class="row"><b>'+kinds[e.k]+'　'+machine(e.m)+'</b>'+tag((e.urgent?'紧急 ':warn(e)?'超时 ':'')+phases[e.stage],warn(e)?4:closed?0:3)+'</div><p>'+esc(e.msg)+'</p><small>'+code(e.j)+' · '+date(e.time)+' · '+esc(e.who)+' 上报<br>负责人　'+esc(e.owner)+'</small>'+(limit?'':e.notes.map(n=>'<div class="log">'+(typeof n==='string'?esc(n):date(n.time)+' '+esc(n.who)+'　'+esc(n.note))+'</div>').join(''))+'<div class="actions">'+(closed?'':e.stage===2&&!admin?tag('等主管复核',2):btn(['接单','填写处理结果','复核关闭'][e.stage],'handleIssue('+e.i+')',''))+(e.stage===2&&admin?btn('退回','handleIssue('+e.i+',true)'):'')+'</div></div>').join('')||empty(closed?'暂无关闭记录':'没有待处理异常')
+}
+function costs(o){if(!o.cost)return '待填成本';let [p,m,w,mach,extra]=o.cost,c=m+w*o.hours+mach+extra;return '已记成本 ¥'+c.toFixed(2)+'　按末道合格数试算盈亏 ¥'+(o.q.at(-1)*p-c).toFixed(2)}
+function orders(full=false){
+ return '<section class="panel"><div class="row section"><h2>订单进度</h2><small>各工序累计合格数 / 计划数量</small>'+(admin?'':'')+'</div>'+d.jobs.map((o,j)=>({o,j})).sort((a,b)=>Number(a.o.q.at(-1)===a.o.n)-Number(b.o.q.at(-1)===b.o.n)||a.o.due.localeCompare(b.o.due)).map(({o,j})=>'<div class="job"><div><h3>'+esc(o.name)+'</h3><small>'+code(j)+'　'+o.n+' 件</small></div><div class="steps">'+o.route.map((s,i)=>'<div>'+esc(s)+' <b>'+o.q[i]+'</b><div class="bar"><b style="width:'+o.q[i]/o.n*100+'%"></b></div></div>').join('')+'</div><div>'+tag(o.q.at(-1)===o.n?'已完工':late(o)?'已逾期':o.due===day(now())?'今日交付':'进行中',o.q.at(-1)===o.n?1:late(o)?4:2)+'<br><small>交期 '+o.due+'</small></div><div class="actions">'+btn('报工','report('+j+')','sm')+btn('详情','detail('+j+')','light sm')+'</div></div>'+(full?'<small>人工 '+o.hours+' 小时　报废 '+o.bad.reduce((a,b)=>a+b,0)+' 件　'+(admin?costs(o):'')+'</small>':'')).join('')+(d.jobs.length?'':empty('还没有订单。请管理员新建第一张工单。'))+'</section>'
+}
+function logs(j=null,m=null){return d.logs.map((l,i)=>({...l,i})).reverse().filter(l=>(j===null||l.j===j)&&(m===null||l.m===m)).slice(0,80).map(l=>'<div class="log"><small>'+date(l.time)+'　'+esc(l.who)+'　'+code(l.j)+'　'+machine(l.m)+'</small><p>'+esc(l.note)+' '+(l.undone?'（已撤回）':l.op==='progress'&&admin?btn('撤回','undo('+l.i+')','link'):'')+'</p></div>').join('')||empty('暂无记录')}
+const field=(s,k,v='',type='text')=>'<label>'+s+'<input name="'+k+'" type="'+type+'" maxlength="100" value="'+esc(v)+'" required></label>',num=(s,k,v='',step=1)=>'<label>'+s+'<input name="'+k+'" min="0" type="number" step="'+step+'" value="'+esc(v)+'" required></label>',sel=(s,k,x)=>'<label>'+s+'<select name="'+k+'" required>'+x+'</select></label>',pairFields=(a,b)=>'<div class="two">'+a+b+'</div>',machines=(v=-1)=>opt([[-1,'无机台 / 线下'],...d.machines.map((u,i)=>[i,u.name])],v),jobs=(v=-1,extra=true)=>opt([...(extra?[[-1,'未关联订单']]:[]),...d.jobs.map((o,i)=>[i,o.code+' '+o.name])],v)
+function show(title,html){dlg.innerHTML='<div class="row"><h2>'+title+'</h2>'+btn('关闭','dlg.close()','link')+'</div>'+html;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+function form(title,op,html,props={},submit='保存'){
+ let rev=d.rev
+ show(title,'<form id="form">'+html+field('操作人','who',who)+'<p class="err" id="err" role="alert"></p><button id="submit">'+submit+'</button></form>')
+ $('form').onsubmit=async ev=>{
+ ev.preventDefault();let a={...Object.fromEntries(new FormData(ev.target)),op,rev,...props}
+ $('submit').disabled=true
+ try{await sync(a);who=a.who;dlg.close();toast('预览已更新')}catch(e){$('err').textContent=e.message+'。';$('submit').disabled=false}}
+ return $('form').elements
+}
+function editM(i){form(i<0?'添加机床':'修改设备名称','machine',field('机台名称或编号','name',d.machines[i]?.name),{m:String(i)})}
+function jobForm(i=-1){let o=d.jobs[i]
+ form(o?'修改 '+code(i):'新建订单',o?'edit':'job',(o?'':field('订单号（每种零件独立编号）','code'))+field('零件名称','name',o?.name)+pairFields(num('计划件数','n',o?.n),field('交货日期','due',o?.due||day(now()),'date'))+(o?'':field('工序按顺序填，用逗号分隔，保存后固定','route','下料，机加工，检验，入库')),{j:i})}
+function unit(i){
+ let u=d.machines[i]
+ show(esc(u.name)+' '+tag(states[u.s],u.s),'<p>'+code(u.j)+'</p><small>最近更新 '+date(u.time)+'　'+esc(u.by)+'</small><div class="actions">'+btn('更新状态','statusForm('+i+')','')+btn('上报异常','issue('+i+')','danger')+(u.j>=0?btn('报工','report('+u.j+','+i+')'):'')+(admin?btn('改名','editM('+i+')'):'')+'</div><div class="note">故障需上报并复核关闭。工序报工不会自动改变机台状态。</div>'+logs(null,i))
+}
+function statusForm(m){let u=d.machines[m]
+ if(u.s===4){dlg.close();return go(3)}
+ form(esc(u.name)+' 状态','status',sel('当前状态','s',opt(states.map((s,i)=>[i,s]).filter(x=>x[0]!==4),u.s))+sel('关联订单','j',jobs(u.j)),{m})}
+function detail(j){let o=d.jobs[j];show(code(j)+'　'+esc(o.name),'<p>计划 '+o.n+' 件　交期 '+o.due+'</p>'+o.route.map((s,i)=>'<div class="log row"><b>'+esc(s)+'</b>合格 '+o.q[i]+'　报废 '+o.bad[i]+'</div>').join('')+'<div class="note">人工合计 '+o.hours+' 小时<br>关联设备　'+(d.machines.map((u,i)=>u.j===j?machine(i):'').filter(Boolean).join('、')||'无')+'<br>'+(admin?costs(o):'')+'</div><div class="actions">'+btn('报工','report('+j+')','')+btn('上报异常','issue(-1,'+j+')')+(admin?btn('成本试算','costForm('+j+')')+btn('修改订单','jobForm('+j+')')+(loop?btn('扫码报工','pair('+j+')'):''):'')+'</div>'+logs(j))}
+function costForm(j){let c=d.jobs[j].cost||[]
+ form(code(j)+' 成本试算','cost','<small>收入按末道合格数 × 不含税售价。累计人工小时 × 统一时薪，另加本单累计费用。请勿重复计入人工，未计费用会影响结论。</small>'+['price','material','wage','machine','extra'].map((k,i)=>num(['单件售价（元）','材料净额（元）','平均时薪（元）','机台费用（元）','外协及其他费用（元）'][i],k,c[i],0.01)).join(''),{j},'保存后在订单管理查看')}
+function report(j=0,m=-1){
+ if(!d.jobs.length)return toast('请先在订单管理里新建订单')
+ let f=form('工序报工','progress',sel('订单','j',jobs(j,false))+sel('设备（先在看板绑定订单）','m','')+sel('工序','step','')+'<small id="hint"></small>'+pairFields(num('新增合格件','good'),num('新增报废件','bad',0))+num('本次总人工小时（2人各3小时填6）','hours',0,0.01)+'<small>只填本次新增数据。报废件不冲减上道已报数量，返工后合格只记一次。</small>',{},'提交报工')
+ function hint(){let o=d.jobs[f.j.value],k=+f.step.value;let max=(k?o.q[k-1]:o.n)-o.q[k];f.good.max=max;$('hint').textContent='已报 '+o.q[k]+' 件，本次最多新增 '+max+' 件。'}
+ function refresh(){let o=d.jobs[f.j.value];f.step.innerHTML=opts(o.route,Math.max(0,o.q.findIndex((q,i)=>q<(i?o.q[i-1]:o.n))));f.m.innerHTML=opt([[-1,'无机台 / 线下'],...d.machines.map((u,i)=>[i,u.name]).filter(x=>d.machines[x[0]].j===+f.j.value)],m);hint()}
+ refresh();f.j.onchange=refresh;f.step.onchange=hint
+}
+function issue(m=-1,j=-1){
+ let f=form('上报异常','issue',sel('设备','m',machines(m))+sel('相关订单','j',jobs(d.machines[m]?.j??j))+pairFields(sel('类型','k',opts(kinds,m<0?1:0)),sel('优先级','urgent',opts(['普通','紧急'])))+field('交给谁处理','owner')+'<label>现场情况<textarea required maxlength="220" name="msg"></textarea></label><small>设备故障自动紧急，优先关联设备当前工单。提醒仅显示在打开的看板内。</small>',{},'提交异常')
+ f.m.onchange=()=>f.j.value=d.machines[f.m.value]?.j??j
+ f.k.onchange=()=>{f.owner.value=['维修组','质检组','仓库','生产主管','生产主管'][+f.k.value];f.urgent.value=f.k.value==='0'?1:0}
+ f.k.onchange()
+}
+function handleIssue(i,back=false){let e=d.issues[i];form(back?'退回处理':['确认接单','提交处理结果','主管复核'][e.stage],back?'back':['take','fix','close'][e.stage],'<p>'+esc(e.msg)+'</p>'+field(back?'退回原因':['接单说明','采取的措施','复核结果（故障关闭后机台回到待机）'][e.stage],'msg',!e.stage?'已接单':''),{i},'确认')}
+function undo(l){form('撤回本次报工','undo','<p>'+esc(d.logs[l].note)+'</p>'+field('原因','msg'),{l},'确认撤回')}
+function brief(){
+ let a=d.logs.filter(l=>l.op==='progress'&&!l.undone&&day(l.time)===day(now())),b=d.jobs.filter(late),x=d.issues.filter(warn),z=d.machines.filter(u=>u.s===4)
+ show('今日简报　'+day(now()),'<small>按北京时间和当前记录自动汇总</small><div class="note">今日末道新增 '+a.reduce((v,l)=>v+(l.step===d.jobs[l.j].route.length-1?l.good:0),0)+' 件，报废 '+a.reduce((v,l)=>v+l.bad,0)+' 件，新增人工 '+a.reduce((v,l)=>v+l.h,0).toFixed(2)+' 小时。</div><h3>优先跟进 '+x.length+' 项</h3>'+x.map(e=>'<p class="log">'+machine(e.m)+'　'+esc(e.msg)+'<br>跟进人　'+esc(e.owner)+'</p>').join('')+'<div class="log">故障机台　'+(z.map(u=>esc(u.name)).join('、')||'无')+'</div><h3>逾期未完工 '+b.length+' 单</h3>'+b.map(o=>'<p class="log">'+esc(o.code)+'　末道还差 '+(o.n-o.q.at(-1))+' 件，请主管核对交期。</p>').join('')+'<small>合格件按末道统计，不重复累计各工序。示例中的历史期初数量不计入今日报工。</small>')
+}
+function download(name,s){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s]));a.download='驰航-'+space+'-'+day(now())+name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function csv(){download('-流水.csv','\ufeff'+[['时间','订单','设备','操作人','事项','已撤回'],...d.logs.map(l=>[new Date(l.time+28800000).toISOString().slice(0,19).replace('T',' '),d.jobs[l.j]?.code||'',d.machines[l.m]?.name||'',l.who,l.note,l.undone?'是':''])].map(row=>row.map(t=>'"'+String(t).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"').join(',')).join('\r\n'))}
+const glyph=(path)=>'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+path+'"/></svg>'
+const drawings=['M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z','M6 3h9l4 4v14H5V3Z M9 9h3 M9 13h6 M9 17h4','M3 17h18V5H3Z M8 21h8 M12 17v4 M6 11h3l2-3 3 6 2-3h2','M18 9a6 6 0 0 0-12 0c0 6-3 6-3 8h18c0-2-3-2-3-8 M10 20q2 3 4 0 M12 2v1','M4 8V4h11 M20 13v7H4v-8 M9 15l1-4 9-9 3 3-9 9z']
+let names=['总览','订单','设备','异常','报工'],titles=['生产总览','订单进度','设备状态','异常跟进','车间报工']
+function go(t){dlg.close();tab=t;render();scrollTo(0,0)}
+async function sync(a){if(a){if(a.rev!==d.rev)throw Error('订单已更新，请重新打开');let next=JSON.parse(JSON.stringify(d));change(next,a);d=next}render()}
+function summary(){
+ let groups=[1,0,2,3,5,4].map(i=>[i,d.machines.filter(m=>m.s===i).length]),total=d.machines.length
+ let marks=groups.flatMap(([s,n])=>Array(n).fill(s)).map((s,i)=>'<path class="s'+s+'" stroke="var(--c)" stroke-linecap="round" stroke-width="'+Math.min(9,190/total)+'" transform="rotate('+i*360/total+' 80 80)" d="M80 8v18"/>').join('')
+ return '<section class="panel focus"><div class="row"><h2>机床状态</h2>'+btn('全部 '+total+' 台 ›','go(2)','link')+'</div><div class="machineSummary"><button class="dial" onclick="go(2)"><svg viewBox="0 0 160 160">'+marks+'</svg><span><b>'+groups[0][1]+'</b>台生产中</span></button><div class="list">'+groups.map(([s,n])=>'<div class="s'+s+'"><span class="status">'+states[s]+'</span><b>'+n+'</b></div>').join('')+'</div></div></section>'
+}
+function focusList(){
+ let items=d.issues.map((e,i)=>({...e,i})).filter(e=>e.stage<3).sort((a,b)=>Number(warn(b))-Number(warn(a)))
+ let buttons=items.map(e=>btn('<span class="symbol s'+(warn(e)?4:3)+'">'+glyph(e.k===0?'M9 4a6 6 0 0 0 6 8l6 6-3 3-6-6a6 6 0 0 1-8-7l4 4 4-4z':'M3 7l9-4 9 4-9 5z M3 7v10l9 5 9-5V7 M12 12v10')+'</span><span><b>'+machine(e.m)+' · '+kinds[e.k]+'</b><small>'+esc(e.owner)+' · '+(warn(e)&&!e.stage?'等待 '+Math.max(0,Math.floor((now()-e.time)/60000))+' 分钟':phases[e.stage])+'</small></span><i>›</i>','go(3);document.querySelectorAll(\'.event\')['+items.indexOf(e)+'].scrollIntoView({block:\'center\'})','task'))
+ let overdue=d.jobs.flatMap((o,j)=>late(o)?[btn('<span class="symbol s4">'+glyph('M3 5h18v16H3z M3 10h18 M8 3v4 M16 3v4 M12 13v2 M12 18h.01')+'</span><span><b>'+esc(o.name)+' · 交付逾期</b><small>'+code(j)+' · 还差 '+(o.n-o.q.at(-1))+' 件</small></span><i>›</i>','detail('+j+')','task')]:[])
+ let all=[...buttons.slice(0,1),...overdue,...buttons.slice(1)]
+ return '<section class="panel focus"><div class="row"><h2>需要关注 <small>'+all.length+' 项</small></h2>'+btn('跟进异常 ›','go(3)','link')+'</div>'+all.join('')+(all.length?'':empty('暂无未结异常或逾期订单'))+'</section>'
+}
+function progressList(){
+return '<section class="panel production"><div class="row"><h2>订单进度</h2>'+btn('全部订单 ›','go(1)','link')+'</div>'+d.jobs.map((o,j)=>({o,j})).sort((a,b)=>Number(a.o.q.at(-1)===a.o.n)-Number(b.o.q.at(-1)===b.o.n)||a.o.due.localeCompare(b.o.due)).map(({o,j})=>{
+ let q=o.q.at(-1),pct=Math.floor(100*q/o.n)
+ return btn('<div class="row"><b>'+esc(o.name)+' <small>'+code(j)+'</small></b><strong>'+pct+'%</strong></div><div class="bar"><b style="width:'+pct+'%"></b></div><div class="row"><small>'+esc(o.route.at(-1))+' '+q+' / '+o.n+' 件</small><small class="'+(late(o)?'hot':'')+'">'+(q===o.n?'已完工':late(o)?'已逾期 · '+o.due.slice(5):o.due.slice(5)+' 交付')+'</small></div>','detail('+j+')','progress')
+}).join('')+'</section>'
+}
+function render(){
+ let n=d.issues.filter(e=>e.stage<3).length
+ $('nav').innerHTML=names.map((s,i)=>btn(glyph(drawings[i])+'<span>'+s+'</span>'+(i===3&&n?'<em>'+n+'</em>':''),'go('+i+')',i===tab?'on':'')).join('')
+ $('tools').innerHTML='<small>示例预览</small>'
+ let top=['今日简报','新建订单','添加设备','上报异常','生产记录'][tab],fn=['brief()','jobForm()','editM(-1)','issue()','historyLog()'][tab]
+ let body=[()=>'<div class="dashboard">'+summary()+focusList()+'</div>'+progressList(),()=>orders(true),()=>map(),()=>'<section class="panel"><small>紧急问题优先显示。普通异常 15 分钟未接单会标红。</small>'+eventList()+'<details><summary>已关闭记录</summary>'+eventList(false,true)+'</details></section>',()=>'<section class="panel"><div class="two">'+btn('工序报工','report()','big')+btn('上报异常','issue()','light big')+'</div><h2 class="recent">最近操作</h2>'+logs()+'</section>'][tab]()
+ $('main').innerHTML='<div class="row top"><h1>'+titles[tab]+'</h1>'+btn(top,fn,'')+'</div>'+body
+ $('foot').innerHTML='虚构数据，仅供体验。刷新后重置，请勿填写真实信息。'
+}
+function historyLog(){show('生产记录',btn('导出流水','csv()')+logs())}
+render()
+setInterval(()=>{if(!dlg.open&&tab===0)render()},60000)
+
+</script></body></html>
